@@ -1,0 +1,49 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "温江区柳城街道绿地调查片区（近似）",
+        "confidence": "approximate",
+        "source": "OpenStreetMap road nodes + course boundary description",
+        "note": "正式范围以实验三现状图纸为准"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              103.8406,
+              30.7021
+            ],
+            [
+              103.8337,
+              30.7039
+            ],
+            [
+              103.8262,
+              30.7032
+            ],
+            [
+              103.8338,
+              30.6966
+            ],
+            [
+              103.8419,
+              30.6894
+            ],
+            [
+              103.8467,
+              30.6934
+            ],
+            [
+              103.8406,
+              30.7021
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
